@@ -2136,10 +2136,12 @@
             // 表示しているタブ名を取得
             var page_name = event_name_arr[page_index].value;
 
-            if (page_name == 'mora_list') {
+            if (page_name == 'mora_list' || page_name == 'medi_list') {
               $('#sort_icon').hide();
+              $('.page').removeClass('mtd-3067-has-filter-bar');
             } else {
               $('#sort_icon').show();
+              $('.page').addClass('mtd-3067-has-filter-bar');
             }
 
           });
