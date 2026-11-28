@@ -16615,3 +16615,45 @@ a.p-referral-button:hover {
 /* /限定クーポン
 ------------------------------------------------------------
 ----------------------------------------------------------*/
+
+/* UI絞り込みの機能の改修 202611271724 */
+.mtd-3067-has-filter-bar {
+  padding-bottom: 52px;
+}
+
+.mtd-3067-filter-bar {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 20;
+  box-sizing: border-box;
+  height: 52px;
+  padding: 8px 14px;
+  background-color: rgba(255, 255, 255, 0.8);
+  box-shadow: 0 -4px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mtd-3067-filter-bar__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  width: 100%;
+  height: 36px;
+  border: 1px solid #1f8ed6;
+  border-radius: 4px;
+  background-color: #3b98d4;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.mtd-3067-filter-bar__icon {
+  display: block;
+  width: 16px;
+  height: 16px;
+}
+/* /UI絞り込みの機能の改修 202611271724 */
