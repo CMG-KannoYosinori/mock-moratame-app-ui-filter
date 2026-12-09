@@ -16679,6 +16679,7 @@ a.p-referral-button:hover {
 
 .mtd-3067-recommend-heading {
   color: #d4685e;
+  border-top: #fcfcfc;
 }
 
 .mtd-3067-list-heading__mark {
@@ -16692,5 +16693,15 @@ a.p-referral-button:hover {
 .mtd-3067-recommend-heading__label {
   position: relative;
   top: 2px;
+}
+
+.p-recommend-tame-section.mtd-3067-recommend-section {
+  padding-top: 0;
+  border-top: none;
+  background-color: #fcfcfc;
+}
+
+#recommend_p_list.mtd-3067-recommend-list {
+  border-top: 1px solid #d2d2d2;
 }
 /* /UI絞り込みの機能の改修 202611271724 */
