@@ -16656,4 +16656,41 @@ a.p-referral-button:hover {
   width: 16px;
   height: 16px;
 }
+
+.mtd-3067-list-heading,
+.mtd-3067-recommend-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 38px;
+  margin: 0;
+  padding: 0;
+  background-color: #fcfcfc;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1;
+}
+
+.mtd-3067-list-heading {
+  gap: 5px;
+  color: #3b98d4;
+}
+
+.mtd-3067-recommend-heading {
+  color: #d4685e;
+}
+
+.mtd-3067-list-heading__mark {
+  display: block;
+  flex: 0 0 19px;
+  width: 19px;
+  height: 18px;
+}
+
+.mtd-3067-list-heading__label,
+.mtd-3067-recommend-heading__label {
+  position: relative;
+  top: 2px;
+}
 /* /UI絞り込みの機能の改修 202611271724 */
